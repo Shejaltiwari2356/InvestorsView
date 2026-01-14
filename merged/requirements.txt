@@ -1,0 +1,25 @@
+# Core
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# LangChain + Gemini
+langchain
+langchain-core
+langchain-google-genai>=2.0.0
+langchain-community
+langgraph
+
+# Search Tools
+tavily-python
+requests
+
+# File Parsing
+python-pptx
+PyMuPDF
+pillow
+pdf2image
+
+# Google GenAI (direct SDK)
+google-genai

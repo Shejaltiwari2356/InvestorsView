@@ -1,0 +1,43 @@
+{
+  "workspace": {
+    "name": "Investor Intelligence Suite",
+    "type": "fastapi-project",
+    "language": "python",
+    "framework": "fastapi",
+    "aiModel": "gemini",
+    "mainDirectory": "merged"
+  },
+  "preferences": {
+    "codeStyle": "black",
+    "linting": "flake8",
+    "testing": "pytest",
+    "documentation": "sphinx",
+    "containerization": "docker"
+  },
+  "integrations": {
+    "apis": {
+      "google_gemini": {
+        "required": true,
+        "envVar": "GOOGLE_API_KEY"
+      },
+      "tavily": {
+        "required": true,
+        "envVar": "TAVILY_API_KEY"
+      },
+      "serper": {
+        "required": true,
+        "envVar": "SERPER_API_KEY"
+      }
+    },
+    "tools": {
+      "langchain": "primary",
+      "pydantic": "validation",
+      "uvicorn": "server"
+    }
+  },
+  "deployment": {
+    "targets": ["docker", "aws-lambda", "gcp-cloud-run"],
+    "environment": "production",
+    "monitoring": "enabled"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Code Quality Check",
+  "description": "Run code quality checks on Python files",
+  "event": "onFileSave",
+  "filePaths": ["**/*.py"],
+  "instructions": "When Python files are saved, perform code quality checks including: 1) Check for proper error handling in async functions, 2) Verify API key usage follows security best practices, 3) Ensure proper cleanup of temporary files, 4) Check for consistent logging patterns, 5) Validate Pydantic model usage. Provide suggestions for improvements.",
+  "enabled": false
+}

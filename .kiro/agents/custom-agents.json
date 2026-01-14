@@ -1,0 +1,22 @@
+{
+  "agents": {
+    "api-tester": {
+      "name": "API Tester",
+      "description": "Specialized agent for testing API endpoints",
+      "systemPrompt": "You are an API testing specialist. When testing endpoints, create comprehensive test cases including edge cases, error conditions, and performance scenarios. Use curl commands and provide detailed analysis of responses.",
+      "tools": ["executeBash", "readFile", "fsWrite"],
+      "mcpServers": ["web-search"],
+      "allowedTools": ["curl", "http"],
+      "enabled": false
+    },
+    "deployment-helper": {
+      "name": "Deployment Helper", 
+      "description": "Assists with deployment and infrastructure tasks",
+      "systemPrompt": "You are a deployment and infrastructure specialist. Help with containerization, cloud deployment, environment configuration, and monitoring setup. Focus on security best practices and scalability.",
+      "tools": ["executeBash", "readFile", "fsWrite", "listDirectory"],
+      "mcpServers": ["filesystem"],
+      "allowedTools": ["docker", "kubectl", "terraform"],
+      "enabled": false
+    }
+  }
+}

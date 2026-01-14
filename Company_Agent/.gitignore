@@ -1,0 +1,23 @@
+# --- Python Specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# --- Environment Secrets (CRITICAL) ---
+.env
+
+# --- VS Code & IDE ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- Project Specific Outputs ---
+*.json
+*.log

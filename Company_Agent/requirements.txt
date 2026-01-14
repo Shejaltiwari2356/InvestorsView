@@ -1,0 +1,8 @@
+langchain
+langchain-core
+langchain-google-genai>=2.0.0
+tavily-python
+pydantic
+python-dotenv
+fastapi
+uvicorn

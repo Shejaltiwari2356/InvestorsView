@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "investor-intelligence": {
+      "command": "/Users/chinmaychaudhari/Documents/hackathon/hackxios/merged/venv/bin/python",
+      "args": ["mcp_server.py"],
+      "cwd": "/Users/chinmaychaudhari/Documents/hackathon/hackxios/merged",
+      "env": {
+        "GOOGLE_API_KEY": "",
+        "GEMINI_API_KEY": "",
+        "TAVILY_API_KEY": "",
+        "SERPER_API_KEY": ""
+      },
+      "disabled": false,
+      "autoApprove": [
+        "get_agent_status"
+      ]
+    }
+  }
+}

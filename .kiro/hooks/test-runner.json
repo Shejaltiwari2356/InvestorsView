@@ -1,0 +1,8 @@
+{
+  "title": "Run Tests on Save",
+  "description": "Automatically run tests when Python files are saved",
+  "event": "onFileSave",
+  "filePaths": ["**/*.py"],
+  "instructions": "When a Python file is saved, run the appropriate tests for that module. If it's an agent file, run tests for that specific agent. If it's a tool file, run integration tests. Provide a summary of test results and any failures.",
+  "enabled": true
+}

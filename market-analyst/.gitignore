@@ -1,0 +1,93 @@
+# --- Environment Variables (CRITICAL) ---
+# Never commit your API keys (Gemini, Tavily, etc.)
+.env
+.env.local
+.env.*.local
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- FastAPI / Uvicorn ---
+# Log files
+*.log
+logs/
+
+# --- Testing / Coverage ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytestdebug.log
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+
+# --- IDEs / Editors ---
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Ehthumbs.db
+Desktop.ini
+
+# --- Data / Cache ---
+# If you add local caching like Redis or DiskCache later
+.cache/
+data/
+*.db
+*.sqlite
+
+# --- Dependency Management ---
+# Keep these UNLESS you use a specific package manager like Poetry
+# .python-version

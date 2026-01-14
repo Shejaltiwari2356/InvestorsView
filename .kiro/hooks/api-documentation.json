@@ -1,0 +1,8 @@
+{
+  "title": "Update API Documentation",
+  "description": "Update API documentation when endpoints are modified",
+  "event": "onFileSave",
+  "filePaths": ["main.py", "agents/*.py", "schemas/*.py"],
+  "instructions": "When API-related files are modified, check if the API documentation needs to be updated. Update the README.md file with any new endpoints, request/response schemas, or usage examples. Ensure the FastAPI auto-generated docs are accurate.",
+  "enabled": true
+}
